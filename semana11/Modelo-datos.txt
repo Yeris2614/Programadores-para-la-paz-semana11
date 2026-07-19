@@ -1,0 +1,23 @@
+Entidad: Causa
+Campos principales:
+- id: Identificador único de la causa (clave primaria).
+- titulo: Nombre o título de la iniciativa comunitaria.
+- descripcion: Detalle de los objetivos y necesidades de la causa.
+- fecha_creacion: Fecha en la que se registró la propuesta en la plataforma.
+- estado: Estado actual de la causa (ej. Activa, Completada, En Revisión).
+
+Propósito:
+Guardar y organizar las causas, proyectos o iniciativas comunitarias que serán publicadas y visibles para todos los miembros de la plataforma.
+
+
+Entidad: Apoyo
+Campos principales:
+- id: Identificador único del registro de apoyo (clave primaria).
+- causa_id: Identificador de la causa vinculada (clave foránea).
+- usuario_id: Identificador del miembro de la comunidad que brinda el apoyo.
+- fecha_apoyo: Fecha y hora exacta en la que se registró el respaldo.
+- tipo_apoyo: Modalidad de ayuda (ej. Firma virtual, Voluntariado, Difusión).
+
+Propósito:
+Registrar y contabilizar de manera estructurada los apoyos que recibe cada causa, permitiendo medir el impacto social y hacer un seguimiento transparente de la participación comunitaria.
+

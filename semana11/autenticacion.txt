@@ -1,0 +1,13 @@
+El texto se divide en tres ideas clave que explican cómo funciona la seguridad en una aplicación web:
+​1. ¿Para qué sirve el Login? (Autenticación)
+​Identificación previa: El propósito principal del login (inicio de sesión) es verificar la identidad de un usuario antes de que interactúe con el sistema.
+​Control de acceso: Actúa como una barrera de seguridad que determina qué funciones específicas tiene permitidas realizar ese usuario según su rol o cuenta.
+​2. ¿Por qué se deben proteger las rutas? (Autorización)
+​Privacidad: Ciertas URLs o secciones de la aplicación contienen información privada o registros internos del sistema que no son de carácter público.
+​Restricción de acciones: Evita que cualquier usuario o atacante externo pueda ejecutar acciones críticas (como modificar configuraciones, borrar bases de datos o ver información de otros usuarios) si no tiene los permisos necesarios.
+​3. Exposición de Datos Sensibles (Seguridad de la Información)
+​Privacidad por diseño: Hay datos críticos que bajo ninguna circunstancia deben quedar expuestos públicamente en el código o en las respuestas de la aplicación.
+​Elementos que se deben ocultar:
+​Credenciales: Contraseñas, tokens de seguridad, claves de API.
+​Información personal: Documentos de identidad, números telefónicos, direcciones residenciales.
+​Datos comunitarios: Cualquier información sensible compartida por los miembros de la comunidad que vulnere su privacidad.
